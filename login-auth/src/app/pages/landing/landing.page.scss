@@ -1,0 +1,46 @@
+ion-content {
+  --background: url('/assets/bg.png') no-repeat center center / cover;
+}
+
+
+ion-fab {
+    background: transparent; /* Red background with some transparency */
+    border: 1px solid black; /* Black border */
+    width: 56px; /* Size for the fab button */
+    height: 56px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    margin-top: var(--ion-safe-area-top, 0)
+  }
+
+  .container-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+  }
+
+  .container-wrapper, img {
+    width: 70%; /* Size for the fab button */
+    height: 70%;
+    align-items: center;
+    margin: 190px 50px 50px 50px;
+  }
+
+  .tap-to-continue {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .tap-to-continue p {
+    font-size: 1rem;
+    color: rgb(152, 150, 150);
+    text-align: center;
+    
+  }
+  
+  
+  
+
+  

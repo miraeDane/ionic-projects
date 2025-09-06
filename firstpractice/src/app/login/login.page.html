@@ -1,0 +1,27 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>login - mimsh.co.ph</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card>
+    <ion-card-header>
+      <img src="assets/philsafe_logo.png" alt="philsafelogo">
+      <ion-card-title>Philsafe Login</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-item>
+        <ion-input placeholder="Username"></ion-input>
+      </ion-item>
+      <br>
+      <ion-item>
+        <ion-input placeholder="Password" type="password"></ion-input>
+      </ion-item>
+      <br>
+      <ion-button expand="block" (click)="logIn()">Login</ion-button>
+      <ion-button expand="block" color="secondary" (click)="register()">Register</ion-button>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
